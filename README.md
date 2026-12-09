@@ -1,4 +1,6 @@
-# mathmodels:  A Powerful R Toolkit for Mathematical Modeling <img src="man/figures/logo.png" align="right" height="139" alt="mathmodels logo" />
+<img src="man/figures/logo.png" align="right" width="139" height="139" alt="mathmodels logo" />
+
+# mathmodels:  A Powerful R Toolkit for Mathematical Modeling
 
 <!-- badges: start -->
 <!-- badges: end -->
