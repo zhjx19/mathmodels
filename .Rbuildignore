@@ -22,6 +22,7 @@
 ^vignettes/welcome\.html$
 ^vignettes/welcome\.md$
 ^_pkgdown\.yml$
+^pkgdown$
 ^CLAUDE\.md$
 ^cran-comments\.md$
 ^CLAUDE\.md$
