@@ -14,6 +14,10 @@ docs/pkgdown.yml
 
 # --- Local workspace (agent sessions, quality reports) ---
 .zcode
+.workbuddy/
+
+# --- Local agent memory (never published) ---
+AGENTS.md
 
 # --- Local-only notes ---
 CRAN_SUBMISSION.md

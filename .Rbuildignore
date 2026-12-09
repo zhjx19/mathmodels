@@ -24,8 +24,8 @@
 ^_pkgdown\.yml$
 ^pkgdown$
 ^CLAUDE\.md$
-^cran-comments\.md$
-^CLAUDE\.md$
+^\.workbuddy$
+^AGENTS\.md$
 ^cran-comments\.md$
 ^CRAN_SUBMISSION\.md$
 ^doc$
